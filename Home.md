@@ -1,1 +1,1 @@
-Welcome to the format-commande-publique wiki!
+Bienvenue sur le Wiki du format réglementaire des données de la commande publique.
