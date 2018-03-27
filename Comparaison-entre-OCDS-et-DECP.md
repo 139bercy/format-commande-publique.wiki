@@ -5,7 +5,7 @@ L'Open Contracting Partnership a développé un format de données, l'Open Contr
 Seuls deux champs du format DECP n'ont actuellement (OCDS 1.1.1, mars 2018) pas de champ correspondant dans le format OCDS :
 
 - `nature`
-- `procedure`
+- `formePrix`
 
 Si vous avez des questions sur la publication de données françaises vers le format OCDS, envoyez un email à [commandepublique@data.gouv.fr](mailto:commandepublique@data.gouv.fr).
 
